@@ -1,7 +1,12 @@
 # Real-Time Fraud / Anomaly Detector
 
 Real-time transaction scoring service built with **FastAPI**, **Scikit-learn (`IsolationForest`)**, and a live event simulator.
-
+## Live Demo
+- **API Base:** https://realtime-fraud-detector-vkih.onrender.com
+- **Swagger UI (`/docs`):** https://realtime-fraud-detector-vkih.onrender.com/docs
+- **Metrics (`/metrics`):** https://realtime-fraud-detector-vkih.onrender.com/metrics
+- **Health (`/health`):** https://realtime-fraud-detector-vkih.onrender.com/health
+- 
 ## Quick Start (Local)
 ```bash
 pip install -r requirements.txt
