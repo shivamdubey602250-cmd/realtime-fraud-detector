@@ -14,7 +14,15 @@ class TransactionInput(BaseModel):
     hour: int = 12
     velocity: int = 1
 
-
+@app.get("/")
+def root():
+    return {
+        "service": "realtime-fraud-detector",
+        "docs": "/docs",
+        "health": "/health",
+        "metrics": "/metrics",
+    }
+    
 @app.get("/health")
 def health():
     return {"status": "ok", "model_loaded": True}
