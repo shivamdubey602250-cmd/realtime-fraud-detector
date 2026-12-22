@@ -6,7 +6,6 @@ Real-time transaction scoring service built with **FastAPI**, **Scikit-learn (`I
 - **Swagger UI (`/docs`):** https://realtime-fraud-detector-vkih.onrender.com/docs
 - **Metrics (`/metrics`):** https://realtime-fraud-detector-vkih.onrender.com/metrics
 - **Health (`/health`):** https://realtime-fraud-detector-vkih.onrender.com/health
-- 
 ## Quick Start (Local)
 ```bash
 pip install -r requirements.txt
